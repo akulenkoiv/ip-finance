@@ -4,6 +4,8 @@
 
 ## Локальный запуск
 
+Требуются JDK 25, Maven и MySQL.
+
 1. Создайте локальную базу MySQL с помощью `schema.sql`. Укажите `DB_URL`, `DB_USER` и `DB_PASS` в окружении сервера. Пример URL: `jdbc:mysql://localhost:3306/ip_finance`.
 2. Соберите проект с помощью `mvn -DskipTests package`. Запустите класс `server.ServerApp` из IDE с установленными Maven-зависимостями.
 3. Запустите интерфейс командой `mvn javafx:run`. Порт сервера по умолчанию 8081.
